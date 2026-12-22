@@ -1,0 +1,59 @@
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-l);
+  padding: var(--space-m) var(--space-gutter);
+  @media (min-width: 1024px) {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    padding-block: calc(var(--space-l) + var(--space-xs));
+  }
+}
+.navigation__logo { display: inline-flex; color: var(--color-ink-default); font-size: var(--size-title-m); }
+.navigation__links {
+  display: none;
+  gap: var(--space-l);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  @media (min-width: 1024px) { display: flex; }
+}
+.navigation__links--studio { justify-content: flex-end; }
+.navigation a { text-decoration: none; }
+.navigation__links a {
+  display: inline-block;
+  padding-block: calc(var(--space-s) + var(--space-xs));
+  font: var(--text-ui-medium);
+  text-underline-offset: 0.4em;
+  &:hover, &[aria-current="page"] { text-decoration: underline; }
+}
+.navigation__menu-button {
+  min-block-size: var(--size-control);
+  padding-inline: var(--space-s);
+  border: 0;
+  background: none;
+  font: var(--text-ui-medium);
+  cursor: pointer;
+  @media (min-width: 1024px) { display: none; }
+}
+.navigation__menu {
+  inset: 0;
+  inline-size: 100%;
+  max-inline-size: none;
+  block-size: 100%;
+  max-block-size: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--color-surface-page);
+  color: var(--color-ink-default);
+  overflow-y: auto;
+}
+.navigation__menu-bar { display: flex; justify-content: space-between; align-items: center; padding: var(--space-m) var(--space-gutter); }
+.navigation__menu-main, .navigation__menu-studio { margin: 0; padding: var(--space-xl) var(--space-gutter); list-style: none; }
+.navigation__menu-main { display: flex; flex-direction: column; gap: var(--space-s); }
+.navigation__menu-main a { font: var(--text-label); }
+.navigation__menu-studio { display: flex; flex-direction: column; gap: var(--space-s); border-block-start: 1px solid var(--color-line-default); }
+.navigation__menu-studio a { font: var(--text-title-s); font-weight: var(--weight-regular); }
+.navigation__menu a[aria-current="page"] { text-decoration: underline; }

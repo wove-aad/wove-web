@@ -77,5 +77,20 @@ return [
                 return new Kirby\Cms\Response(snippet('sitemap', compact('pages'), true), 'application/xml');
             }
         ],
+        [
+            // Component preview for checking the build. Signed-in Panel users or local only.
+            'pattern' => 'components',
+            'action'  => function () {
+                $kirby = kirby();
+                if ($kirby->user() === null && $kirby->environment()->isLocal() === false) {
+                    return false;
+                }
+                return new Kirby\Cms\Page([
+                    'slug'     => 'components',
+                    'template' => 'components',
+                    'content'  => ['title' => 'Components', 'robots' => 'noindex,nofollow'],
+                ]);
+            }
+        ],
     ],
 ];

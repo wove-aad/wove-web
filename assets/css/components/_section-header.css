@@ -1,0 +1,15 @@
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+  @media (min-width: 1024px) {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: var(--space-2xl);
+  }
+}
+.section-header__text { max-inline-size: var(--width-text); }
+.section-header__label { margin-block-end: var(--space-m); font: var(--text-ui-bold); }
+.section-header__heading { font: var(--text-heading); letter-spacing: -0.015em; }
+.section-header__name { font: var(--text-label); }

@@ -1,0 +1,14 @@
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-s);
+  min-block-size: var(--size-pill);
+  padding-inline: var(--space-m);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-card);
+  color: var(--color-ink-default);
+  font: var(--text-ui);
+  text-decoration: none;
+  &:hover .pill__label { text-decoration: underline; }
+  &.is-selected { background: var(--color-surface-inverse); color: var(--color-accent-on-action); }
+}

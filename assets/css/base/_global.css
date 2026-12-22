@@ -28,13 +28,11 @@ a { color: inherit; text-underline-offset: 0.2em; }
 
 main:focus { outline: none; }
 
-/* Plain shell until the real header and footer components land on day 2. */
-.site-header, .site-footer, main > * {
-  padding-inline: var(--space-gutter);
-}
-.site-header { padding-block: var(--space-l); font: var(--text-title-m); }
-.site-footer { padding-block: var(--space-section); font: var(--text-small); }
-main > * { padding-block-start: var(--space-section); }
+/* Default template only, until each page type has its own template. */
+.page-default { padding: var(--space-section) var(--space-gutter); }
 
 .flow > * + * { margin-block-start: var(--space-m); }
 .flow h1 { font: var(--text-page-title); letter-spacing: var(--tracking-page-title); }
+
+/* Component preview page only. */
+.preview__name { font: var(--text-small-bold); color: var(--color-ink-muted); }

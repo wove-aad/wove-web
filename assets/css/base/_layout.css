@@ -1,0 +1,25 @@
+/* Compositions (CUBE): layout only, no colour or type. */
+.wrapper {
+  max-width: var(--width-page);
+  margin-inline: auto;
+  padding-inline: var(--space-gutter);
+}
+.section { padding-block-start: var(--space-section); }
+.section--padded { padding-block: var(--space-section); }
+.section__head { margin-block-end: var(--space-heading); }
+
+/* Card grids: one column on phones, then 2, then 3. Cards never stretch to fill a row. */
+.grid { display: grid; gap: var(--space-xl) var(--space-gap); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 768px) {
+  .grid--2, .grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.cluster { display: flex; flex-wrap: wrap; gap: var(--space-s); align-items: center; }
+.stack > * + * { margin-block-start: var(--space-m); }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}

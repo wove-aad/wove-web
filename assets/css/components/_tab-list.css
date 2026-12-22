@@ -1,0 +1,51 @@
+/* Without JavaScript: a stacked list. With it: [data-mode="accordion"] below 1024px, [data-mode="tabs"] from 1024px. */
+.tab-list__heading { font: var(--text-title-s); font-weight: var(--weight-regular); }
+.tab-list__toggle {
+  display: flex;
+  justify-content: space-between;
+  inline-size: 100%;
+  padding: var(--space-m) 0;
+  border: 0;
+  border-block-start: 1px solid var(--color-line-default);
+  background: none;
+  font: inherit;
+  text-align: start;
+  color: var(--color-ink-default);
+  &:disabled { cursor: default; }
+}
+.tab-list__content { display: grid; gap: var(--space-m); padding-block: var(--space-s) var(--space-l); }
+.tab-list__image { display: block; aspect-ratio: 1; max-inline-size: 27rem; border-radius: var(--radius-l); overflow: hidden; }
+.tab-list__title { margin-block-end: var(--space-m); font: var(--text-title-m); }
+.tab-list__body { font: var(--text-body); }
+
+.tab-list[data-mode="accordion"] {
+  & .tab-list__toggle { cursor: pointer; }
+  & .tab-list__toggle::after { content: "+"; }
+  & .tab-list__toggle[aria-expanded="true"]::after { content: "−"; }
+  & .tab-list__toggle[aria-expanded="false"] { color: var(--color-ink-subtle); }
+}
+
+.tab-list[data-mode="tabs"] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: var(--space-gap);
+  & .tab-list__heading { display: none; }
+  & .tab-list__content { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-gap); padding: 0; }
+}
+.tab-list__tabs { display: flex; flex-direction: column; }
+.tab-list__tab {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-m) 0;
+  border: 0;
+  border-block-start: 1px solid var(--color-line-default);
+  background: none;
+  font: var(--text-title-s);
+  font-weight: var(--weight-regular);
+  text-align: start;
+  color: var(--color-ink-subtle);
+  cursor: pointer;
+  &:hover { color: var(--color-ink-default); text-decoration: underline; }
+  &[aria-selected="true"] { color: var(--color-ink-default); }
+  &[aria-selected="true"]::after { content: "→"; }
+}

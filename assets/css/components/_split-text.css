@@ -1,0 +1,10 @@
+.split-text {
+  display: grid;
+  gap: var(--space-m);
+  @media (min-width: 1024px) {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+    gap: var(--space-section);
+  }
+}
+.split-text__label { font: var(--text-label); }
+.split-text__body { font: var(--text-body); max-inline-size: var(--width-article); }

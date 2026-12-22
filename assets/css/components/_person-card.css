@@ -1,0 +1,12 @@
+.person-card {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space-xs) + var(--space-xs));
+  border-radius: var(--radius-l);
+  color: inherit;
+  text-decoration: none;
+  &:hover .person-card__name { text-decoration: underline; }
+}
+.person-card__image { display: block; aspect-ratio: 3 / 4; margin-block-end: var(--space-xs); border-radius: var(--radius-l); overflow: hidden; }
+.person-card__name { font: var(--text-title-s); }
+.person-card__role { font: var(--text-ui); color: var(--color-ink-muted); }

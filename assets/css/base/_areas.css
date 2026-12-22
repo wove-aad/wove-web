@@ -1,0 +1,8 @@
+/* Impact area colours. Set one class on a page or section; components read --area-light and --area-dark. */
+.area-public-services     { --area-light: var(--color-area-public-services-light);     --area-dark: var(--color-area-public-services-dark); }
+.area-circular-economy    { --area-light: var(--color-area-circular-economy-light);    --area-dark: var(--color-area-circular-economy-dark); }
+.area-data-privacy        { --area-light: var(--color-area-data-privacy-light);        --area-dark: var(--color-area-data-privacy-dark); }
+.area-arts-culture        { --area-light: var(--color-area-arts-culture-light);        --area-dark: var(--color-area-arts-culture-dark); }
+.area-education           { --area-light: var(--color-area-education-light);           --area-dark: var(--color-area-education-dark); }
+.area-mission-led         { --area-light: var(--color-area-mission-led-light);         --area-dark: var(--color-area-mission-led-dark); }
+.area-futures             { --area-light: var(--color-area-futures-light);             --area-dark: var(--color-area-futures-dark); }

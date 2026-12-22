@@ -1,0 +1,16 @@
+/* Where next card, service card. White card, whole card is one link. */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space-s) + var(--space-xs));
+  padding: var(--space-xl);
+  border-radius: var(--radius-l);
+  background: var(--color-surface-card);
+  color: var(--color-ink-default);
+  text-decoration: none;
+  &:hover .card__title { text-decoration: underline; text-underline-offset: 0.15em; }
+}
+.card__title { font: var(--text-title-m); }
+.card__body { font: var(--text-body); color: var(--color-ink-muted); }
+.card__arrow { margin-block-start: var(--space-xl); }
+.card__link { margin-block-start: var(--space-l); font: var(--text-ui-bold); }

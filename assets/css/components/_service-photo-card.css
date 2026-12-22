@@ -1,0 +1,24 @@
+.service-photo-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  aspect-ratio: 2 / 3;
+  padding: var(--space-m);
+  border-radius: var(--radius-l);
+  overflow: hidden;
+  color: var(--color-ink-default);
+  text-decoration: none;
+}
+.service-photo-card__bg { position: absolute; inset: 0; }
+.service-photo-card__caption {
+  position: relative;
+  padding: var(--space-m) calc(var(--space-m) + var(--space-xs));
+  border-radius: var(--radius-s);
+  background: var(--color-surface-card);
+}
+.service-photo-card__name { display: flex; align-items: center; gap: var(--space-s); font: var(--text-title-serif); }
+.service-photo-card__label { flex: 1; }
+.service-photo-card__body { display: none; margin-block-start: var(--space-s); font: var(--text-ui); }
+.service-photo-card:is(:hover, :focus-visible) .service-photo-card__body { display: block; }
+.service-photo-card:hover .service-photo-card__label { text-decoration: underline; }

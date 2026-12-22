@@ -1,6 +1,7 @@
   </main>
-  <footer class="site-footer">
-    <p>&copy; <?= date('Y') ?> <?= html($site->title()) ?></p>
-  </footer>
+  <?php snippet('components/footer') ?>
+<?php foreach ($scripts ?? [] as $script): ?>
+  <script src="<?= wove_asset('/assets/js/' . $script . '.js') ?>" defer></script>
+<?php endforeach ?>
 </body>
 </html>

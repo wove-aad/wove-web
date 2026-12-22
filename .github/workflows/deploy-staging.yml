@@ -45,3 +45,8 @@ jobs:
             **/deploy-staging.yml
             **/deploy-prod.yml
             **/README.md
+            content/**
+            site/accounts/**
+            site/sessions/**
+            site/cache/**
+            media/**

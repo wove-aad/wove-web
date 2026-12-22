@@ -26,7 +26,7 @@ The templates read these fields. Day 3 writes the blueprints to match. Field nam
 
 ## By page type
 
-- **Project:** `client` (page), `area` (page, else the client's), `summary` (card line), `intro`, `stats` (structure: figure, label), `wayHere`, `wayThrough`, `whatWeDid` (structure: label, title, text, image), `wayForward`, `testimonials` (pages), `when`.
+- **Project:** `client` (page), `area` (page, else the client's), `summary` (card line), `intro`, `inShort`, `stats` (structure: figure, label), `wayHere`, `wayThrough`, `whatWeDid` (structure: label, title, text, image), `wayForward`, `testimonials` (pages), `highlights` (structure, up to four), `when`, `with`.
 - **Client:** `area` (page, its main impact area: sets the colour), `statement`, `intro` ("In short"), `stats`, `testimonials`.
 - **Impact area:** `colour` (one of public-services, circular-economy, data-privacy, arts-culture, education, mission-led, futures), `statement`, `intro`, `testimonials`.
 - **Post:** `intro`, `text` (blocks), `author` (person page), `client` (page), `area` (page), `series` (name), `seriesColour` (lime, lilac, coral). The card style follows: no series gives the photo card, a series with a cover the series card, a series without a cover the text card.

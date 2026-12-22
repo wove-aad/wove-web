@@ -69,6 +69,7 @@ return [
         ['pattern' => 'sector', 'action' => fn () => go('impact-areas', 301)],
         ['pattern' => 'sector/(:any)', 'action' => fn ($slug) => go(wove_old_area($slug), 301)],
         ['pattern' => 'tag/(:any)', 'action' => fn ($slug) => go(wove_old_area($slug), 301)],
+        ['pattern' => 'work/helping-citizens-in-ireland-transition-towards-a-circular-economy', 'action' => fn () => go('work/circular-ie', 301)],
         ['pattern' => 'services/(:any)/(:all)', 'action' => fn ($service) => go('services/' . $service, 301)],
         [
             'pattern' => 'robots.txt',

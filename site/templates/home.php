@@ -15,6 +15,7 @@ $posts    = $page->posts()->toPages();
 $posts    = $posts->isNotEmpty() ? $posts : wove_posts()->limit(3);
 snippet('header');
 ?>
+<div class="home-intro">
 <section class="home-hero wrapper">
   <div class="home-hero__text">
     <h1 class="home-hero__title"><?= $page->statement()->or('Shape a better Ireland')->html() ?></h1>
@@ -41,6 +42,7 @@ snippet('header');
   </ul>
 </section>
 <?php endif ?>
+</div>
 
 <?php $services = wove_service_pages(); if ($services->isNotEmpty()): ?>
 <section class="section wrapper" aria-labelledby="home-services">

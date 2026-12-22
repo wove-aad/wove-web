@@ -63,7 +63,7 @@ const bps = [
   ['smallDesktop', 1024],
   ['largeDesktop', 1440],
 ];
-const layoutKeys = { spaceGutter: 'space-gutter', spaceGap: 'space-gap', spaceSection: 'space-section', spaceSectionTight: 'space-section-tight', spaceHeading: 'space-heading', columns: 'grid-columns', postCardHeight: 'size-post-card', cardsVisible: 'layout-cards-visible' };
+const layoutKeys = { spaceGutter: 'space-gutter', spaceGap: 'space-gap', spaceSection: 'space-section', spaceSectionTight: 'space-section-tight', spaceHeading: 'space-heading', columns: 'grid-columns', postCardHeight: 'size-post-card', cardsVisible: 'layout-cards-visible', headerHeight: 'layout-header-height' };
 
 function breakpointVars(name) {
   const bp = t.breakpoint[name];

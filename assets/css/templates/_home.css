@@ -1,9 +1,17 @@
 /* Home (A6). */
+/* The hero and Right now fill the screen below the header, with the cards just above the bottom.
+   When they need more room than that (short screens), the page simply grows. */
+.home-intro {
+  display: flex;
+  flex-direction: column;
+  min-block-size: calc(100svh - var(--layout-header-height));
+  padding-block-end: var(--space-xl);
+}
 .home-hero {
+  flex: 1;
   display: grid;
   align-content: center;
   gap: var(--space-xl);
-  min-block-size: var(--layout-hero-min-height);
   padding-block: var(--space-xl) var(--space-2xl);
   @media (min-width: 1024px) { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: center; }
 }

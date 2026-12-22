@@ -11,6 +11,16 @@
 .testimonial--section { background: var(--area-dark, var(--color-surface-warm)); padding-block: var(--space-section); }
 .testimonial--section .testimonial__card { background: transparent; padding: 0; border-radius: 0; }
 .testimonial__item { display: flex; flex-direction: column; gap: var(--space-xl); }
+.testimonial__items { display: grid; gap: var(--space-2xl); }
+
+/* Once the script runs, all quotes share one space, so the card is as tall as the
+   longest quote. The current one slides and fades in; the others slide out. */
+.is-ready .testimonial__item {
+  grid-area: 1 / 1;
+  transition: opacity var(--motion-gentle) var(--motion-easing), translate var(--motion-gentle) var(--motion-easing), visibility var(--motion-gentle);
+  &:not(.is-current) { opacity: 0; visibility: hidden; translate: calc(var(--motion-distance) * -1) 0; }
+}
+.is-ready .testimonial__item.is-current ~ .testimonial__item:not(.is-current) { translate: var(--motion-distance) 0; }
 .testimonial__quote { margin: 0; font: var(--text-heading); letter-spacing: var(--tracking-heading); max-inline-size: 62rem; }
 .testimonial__name { font: var(--text-ui-bold); }
 .testimonial__pause {
@@ -29,10 +39,17 @@
   margin: var(--space-l) 0 0;
   padding: 0;
   list-style: none;
+}
+.testimonial__client {
+  min-block-size: var(--size-control);
+  padding: 0;
+  border: 0;
+  background: none;
   font: var(--text-ui-bold);
   color: var(--color-ink-subtle);
-  & .is-current { color: var(--color-ink-default); }
+  transition: color var(--motion-quick) var(--motion-easing);
+  &:not(:disabled) { cursor: pointer; }
+  &:not(:disabled):hover { color: var(--color-ink-default); text-decoration: underline; }
+  &[aria-pressed="true"] { color: var(--color-ink-default); }
+  &:disabled { color: var(--color-ink-default); }
 }
-
-/* Each quote fades in as it rotates in. */
-.testimonial[data-testimonial] .testimonial__item:not([hidden]) { animation: wove-fade var(--motion-gentle) var(--motion-easing); }

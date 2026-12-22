@@ -1,0 +1,55 @@
+title: Jobs
+icon: briefcase
+options:
+  create:
+    '*': false
+    webmanager: true
+    admin: true
+  update:
+    '*': false
+    webmanager: true
+    admin: true
+  changeTitle:
+    '*': false
+    webmanager: true
+    admin: true
+  changeSlug:
+    '*': false
+    webmanager: true
+    admin: true
+  changeStatus:
+    '*': false
+    webmanager: true
+    admin: true
+  delete:
+    '*': false
+    webmanager: true
+    admin: true
+  duplicate:
+    '*': false
+    webmanager: true
+    admin: true
+
+tabs:
+  content:
+    label: Content
+    icon: text
+    sections:
+      intro:
+        type: fields
+        fields:
+          statement: fields/statement
+      list:
+        label: Roles
+        type: pages
+        template: job
+        layout: list
+        search: true
+
+      empty:
+        type: fields
+        fields:
+          noRoles:
+            label: When there are no roles
+            type: text
+  seo: tabs/seo

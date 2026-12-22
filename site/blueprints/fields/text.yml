@@ -1,0 +1,11 @@
+label: Text
+type: blocks
+fieldsets:
+  - heading
+  - text
+  - list
+  - quote
+  - image
+  - gallery
+  - video
+  - line

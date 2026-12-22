@@ -1,0 +1,48 @@
+title: Job
+icon: briefcase
+num: date
+options:
+  create:
+    '*': false
+    webmanager: true
+    admin: true
+  update:
+    '*': false
+    webmanager: true
+    admin: true
+  changeTitle:
+    '*': false
+    webmanager: true
+    admin: true
+  changeSlug:
+    '*': false
+    webmanager: true
+    admin: true
+  changeStatus:
+    '*': false
+    webmanager: true
+    admin: true
+  delete:
+    '*': false
+    webmanager: true
+    admin: true
+  duplicate:
+    '*': false
+    webmanager: true
+    admin: true
+
+tabs:
+  content:
+    label: Content
+    icon: text
+    fields:
+      date:
+        label: Date
+        type: date
+        default: today
+        width: 1/2
+      summary:
+        label: Summary
+        type: text
+      text: fields/text
+  seo: tabs/seo

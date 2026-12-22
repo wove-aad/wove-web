@@ -1,0 +1,41 @@
+title: Error
+icon: alert
+options:
+  create:
+    '*': false
+    webmanager: true
+    admin: true
+  update:
+    '*': false
+    webmanager: true
+    admin: true
+  changeTitle:
+    '*': false
+    webmanager: true
+    admin: true
+  changeSlug:
+    '*': false
+    webmanager: true
+    admin: true
+  changeStatus:
+    '*': false
+    webmanager: true
+    admin: true
+  delete:
+    '*': false
+    webmanager: true
+    admin: true
+  duplicate:
+    '*': false
+    webmanager: true
+    admin: true
+
+tabs:
+  content:
+    label: Content
+    icon: text
+    fields:
+      text:
+        label: Text
+        type: textarea
+  seo: tabs/seo

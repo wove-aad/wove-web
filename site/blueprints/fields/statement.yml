@@ -1,0 +1,11 @@
+type: group
+fields:
+  statement:
+    label: Statement
+    type: text
+    help: The one-liner at the top of the page, in the serif. Leave empty to use the title.
+  intro:
+    label: Intro
+    type: textarea
+    buttons: false
+    size: small

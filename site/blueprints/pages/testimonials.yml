@@ -1,0 +1,54 @@
+title: Testimonials
+icon: quote
+options:
+  create:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  update:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  changeTitle:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  changeSlug:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  changeStatus:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  delete:
+    '*': false
+    webmanager: true
+    admin: true
+  duplicate:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+
+tabs:
+  content:
+    label: Content
+    icon: text
+    sections:
+      intro:
+        type: fields
+        fields:
+          statement: fields/statement
+      list:
+        label: Testimonials
+        type: pages
+        template: testimonial
+        layout: table
+        search: true
+  seo: tabs/seo

@@ -1,0 +1,61 @@
+title: Client
+icon: users
+options:
+  create:
+    '*': false
+    webmanager: true
+    admin: true
+  update:
+    '*': false
+    webmanager: true
+    admin: true
+  changeTitle:
+    '*': false
+    webmanager: true
+    admin: true
+  changeSlug:
+    '*': false
+    webmanager: true
+    admin: true
+  changeStatus:
+    '*': false
+    webmanager: true
+    admin: true
+  delete:
+    '*': false
+    webmanager: true
+    admin: true
+  duplicate:
+    '*': false
+    webmanager: true
+    admin: true
+
+tabs:
+  content:
+    label: Content
+    icon: text
+    columns:
+      main:
+        width: 2/3
+        fields:
+          statement:
+            label: Statement
+            type: text
+            help: The one-liner at the top of the client page.
+          intro:
+            label: In short
+            type: textarea
+          stats: fields/stats
+          testimonials: fields/testimonials
+      side:
+        width: 1/3
+        fields:
+          area:
+            label: Main impact area
+            type: pages
+            multiple: false
+            required: true
+            query: site.find('impact-areas').children
+            help: Sets the page colour.
+          contact: fields/contact
+  seo: tabs/seo

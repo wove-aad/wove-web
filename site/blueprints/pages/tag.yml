@@ -1,7 +1,0 @@
-title: Tag
-icon: tag
-
-options:
-  changeTemplate: false
-  changeSlug: false
-  delete: false

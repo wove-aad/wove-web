@@ -1,0 +1,60 @@
+title: People
+icon: users
+options:
+  create:
+    '*': false
+    webmanager: true
+    admin: true
+  update:
+    '*': false
+    webmanager: true
+    admin: true
+  changeTitle:
+    '*': false
+    webmanager: true
+    admin: true
+  changeSlug:
+    '*': false
+    webmanager: true
+    admin: true
+  changeStatus:
+    '*': false
+    webmanager: true
+    admin: true
+  delete:
+    '*': false
+    webmanager: true
+    admin: true
+  duplicate:
+    '*': false
+    webmanager: true
+    admin: true
+
+tabs:
+  content:
+    label: Content
+    icon: text
+    sections:
+      intro:
+        type: fields
+        fields:
+          statement: fields/statement
+      list:
+        label: Everyone
+        type: pages
+        template: person
+        layout: cards
+        search: true
+
+      studio:
+        type: fields
+        fields:
+          studio:
+            label: The studio
+            type: textarea
+          studioImage:
+            label: Studio image
+            type: files
+            multiple: false
+            uploads: image
+  seo: tabs/seo

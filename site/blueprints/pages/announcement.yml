@@ -1,0 +1,69 @@
+title: Announcement
+icon: megaphone
+num: date
+options:
+  create:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  update:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  changeTitle:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  changeSlug:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  changeStatus:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  delete:
+    '*': false
+    webmanager: true
+    admin: true
+  duplicate:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+
+tabs:
+  content:
+    label: Content
+    icon: text
+    fields:
+      date:
+        label: Date
+        type: date
+        default: today
+        width: 1/2
+      home:
+        label: Show in Right now on Home
+        type: toggle
+        width: 1/2
+      services: fields/services
+      area:
+        label: Impact area
+        type: pages
+        multiple: false
+        query: site.find('impact-areas').children
+      link:
+        label: Link
+        type: url
+        help: Optional. Where the announcement leads, for example a post or a news story.
+      text:
+        label: One line
+        type: textarea
+        buttons: false
+        size: small
+  seo: tabs/seo

@@ -1,0 +1,4 @@
+title: Director
+description: Projects, announcements and testimonials, plus Wove Mind posts.
+extends: users/team
+home: /panel/site

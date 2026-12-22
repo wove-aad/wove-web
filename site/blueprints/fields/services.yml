@@ -1,0 +1,8 @@
+label: Teams
+type: multiselect
+help: The first one is the tag on cards.
+options:
+  labs: Labs
+  strategy: Strategy
+  brand: Brand
+  digital: Digital

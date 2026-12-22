@@ -1,5 +1,0 @@
-Title: Strategy
-
-----
-
-Template: strategy

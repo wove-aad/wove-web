@@ -31,6 +31,6 @@ $robotsContent = (in_array('noindex', $robots) ? 'noindex' : 'index') . ', ' . (
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a href="<?= $site->url() ?>" class="site-header__logo"><?php snippet('brand/logo') ?></a>
+    <?php snippet('components/navigation', ['current' => $current ?? null]) ?>
   </header>
   <main id="main" tabindex="-1">

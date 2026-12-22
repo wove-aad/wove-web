@@ -1,0 +1,21 @@
+.page-header { padding-block: var(--space-xl) var(--space-2xl); }
+.page-header--coloured { background: var(--area-light, var(--color-surface-warm)); }
+.page-header__inner {
+  display: grid;
+  gap: var(--space-xl);
+  @media (min-width: 1024px) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 27rem);
+    align-items: end;
+    gap: calc(var(--space-2xl) + var(--space-s));
+  }
+}
+.page-header__kicker { margin-block-end: var(--space-m); font: var(--text-ui-bold); }
+.page-header__kicker--pill {
+  display: inline-block;
+  padding: var(--space-s) var(--space-m);
+  border-radius: var(--radius-pill);
+  background: var(--area-light, var(--color-surface-warm));
+  font: var(--text-small-bold);
+}
+.page-header__statement { font: var(--text-page-title); letter-spacing: var(--tracking-page-title); max-inline-size: var(--width-text); }
+.page-header__lead { margin-block-start: var(--space-l); font: var(--text-lead); max-inline-size: var(--width-article); }

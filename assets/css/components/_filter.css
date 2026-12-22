@@ -1,0 +1,32 @@
+.filter { position: relative; display: inline-block; }
+.filter__button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-s);
+  min-block-size: var(--size-button);
+  padding-inline: calc(var(--space-m) + var(--space-xs));
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-pill);
+  font: var(--text-ui-bold);
+  color: var(--color-ink-default);
+  text-decoration: none;
+  cursor: pointer;
+  list-style: none;
+  &::-webkit-details-marker { display: none; }
+  &:hover { background: var(--color-surface-warm); }
+  &.is-selected, [open] > & { background: var(--color-surface-inverse); color: var(--color-accent-on-action); }
+}
+.filter__menu {
+  position: absolute;
+  inset-block-start: calc(100% + var(--space-s));
+  z-index: 5;
+  min-inline-size: 15rem;
+  margin: 0;
+  padding: var(--space-s) 0;
+  list-style: none;
+  background: var(--color-surface-card);
+  border: 1px solid var(--color-line-default);
+  border-radius: var(--radius-s);
+  & a { display: block; padding: calc(var(--space-s) + var(--space-xs)) calc(var(--space-m) + var(--space-xs)); font: var(--text-ui); text-decoration: none; }
+  & a:hover { text-decoration: underline; }
+}

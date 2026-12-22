@@ -1,0 +1,16 @@
+.news-card {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space-s) + var(--space-xs));
+  padding: calc(var(--space-l) + var(--space-xs));
+  border-radius: var(--radius-l);
+  background: var(--color-surface-card);
+  color: var(--color-ink-default);
+  text-decoration: none;
+  &:hover .news-card__title { text-decoration: underline; }
+  & .card__link { margin-block-start: 0; }
+}
+.news-card__top { display: flex; justify-content: space-between; gap: var(--space-m); font: var(--text-small); color: var(--color-ink-muted); }
+.news-card__label { font: var(--text-annotation); }
+.news-card__title { font: var(--text-title-s); }
+.news-card__body { font: var(--text-ui); color: var(--color-ink-muted); }

@@ -1,0 +1,14 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--size-tag);
+  padding-inline: calc(var(--space-s) + var(--space-xs));
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-card);
+  color: var(--color-ink-default);
+  font: var(--text-small-bold);
+}
+.tag--labs { background: var(--color-service-labs); }
+.tag--strategy { background: var(--color-service-strategy); }
+.tag--brand { background: var(--color-service-brand); }
+.tag--digital { background: var(--color-service-digital); }

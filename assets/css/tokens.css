@@ -105,6 +105,7 @@
   --space-section: 72px;
   --space-heading: 24px;
   --grid-columns: 4;
+  --size-post-card: 440px;
   --size-display: 64px;
   --size-cta: 56px;
   --size-feature: 56px;
@@ -128,6 +129,7 @@
     --space-section: 96px;
     --space-heading: 32px;
     --grid-columns: 8;
+    --size-post-card: 560px;
     --size-display: 96px;
     --size-cta: 72px;
     --size-feature: 64px;
@@ -152,6 +154,7 @@
     --space-section: 112px;
     --space-heading: 40px;
     --grid-columns: 12;
+    --size-post-card: 560px;
     --size-display: 128px;
     --size-cta: 88px;
     --size-feature: 80px;
@@ -176,6 +179,7 @@
     --space-section: 128px;
     --space-heading: 40px;
     --grid-columns: 12;
+    --size-post-card: 560px;
     --size-display: 168px;
     --size-cta: 112px;
     --size-feature: 104px;

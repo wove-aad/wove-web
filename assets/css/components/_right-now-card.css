@@ -1,0 +1,19 @@
+.right-now-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-m);
+  min-block-size: 11rem;
+  padding: var(--space-l);
+  border-radius: var(--radius-l);
+  background: var(--color-surface-card);
+  color: var(--color-ink-default);
+  text-decoration: none;
+}
+.right-now-card__service { display: inline-flex; align-items: center; gap: var(--space-s); font: var(--text-small-bold); }
+.right-now-card__dot { inline-size: var(--size-dot); block-size: var(--size-dot); border-radius: 50%; background: var(--color-surface-warm); }
+.right-now-card__dot--labs { background: var(--color-service-labs); }
+.right-now-card__dot--strategy { background: var(--color-service-strategy); }
+.right-now-card__dot--brand { background: var(--color-service-brand); }
+.right-now-card__dot--digital { background: var(--color-service-digital); }
+.right-now-card__title { font: var(--text-title-serif); }

@@ -1,0 +1,9 @@
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+  padding-block-start: var(--space-l);
+  border-block-start: 1px solid var(--color-line-strong);
+}
+.stat__figure { font: var(--text-figure); letter-spacing: -0.02em; }
+.stat__label { font: var(--text-body); }

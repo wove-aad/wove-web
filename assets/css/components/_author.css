@@ -1,0 +1,12 @@
+.author { display: flex; gap: calc(var(--space-s) + var(--space-xs)); align-items: center; }
+.author__avatar {
+  flex: none;
+  inline-size: var(--size-avatar);
+  block-size: var(--size-avatar);
+  border-radius: 50%;
+  background: var(--color-surface-warm);
+  object-fit: cover;
+}
+.author__text { display: flex; flex-direction: column; }
+.author__name { font: var(--text-small); font-weight: var(--weight-medium); }
+.author__meta { font: var(--text-small); color: var(--color-ink-muted); }

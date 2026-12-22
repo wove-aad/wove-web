@@ -1,0 +1,17 @@
+.contact-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-l);
+  padding: var(--space-xl) var(--space-l);
+  border-radius: var(--radius-l);
+  background: var(--color-feature-mint);
+  @media (min-width: 1024px) {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: var(--space-2xl);
+  }
+}
+.contact-block__prompt { margin-block-end: var(--space-m); font: var(--text-title-l); }
+.contact-block__name { font: var(--text-ui); }

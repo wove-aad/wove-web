@@ -88,7 +88,8 @@
 .home-areas__text { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-l); }
 .home-areas__kicker { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-s); font: var(--text-ui-bold); }
 .home-areas__kicker .post-header__pill { background: var(--color-surface-card); }
-.home-areas__question { font: var(--text-feature); }
+/* Measure as in the A6 design: three short lines at full size. */
+.home-areas__question { max-inline-size: 7.5em; font: var(--text-feature); letter-spacing: var(--tracking-feature); }
 .home-areas__body { max-inline-size: var(--width-article); font: var(--text-body); }
 .home-areas__image { border-radius: var(--radius-l); overflow: hidden; }
 .home-areas__posts {

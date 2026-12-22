@@ -1,0 +1,4 @@
+label: Testimonials
+type: pages
+query: site.find('testimonials').children
+help: Pick from the testimonials list. More than one rotates.

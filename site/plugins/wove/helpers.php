@@ -124,3 +124,14 @@ function wove_contact(Page $page): array
 		],
 	];
 }
+
+/**
+ * Where an old sector or tag address goes: the impact area with the same
+ * slug, a mapped one, or the impact areas page. Only known slugs pass through.
+ */
+function wove_old_area(string $slug): string
+{
+	$map = option('wove.oldAreas', []);
+	$slug = $map[$slug] ?? $slug;
+	return wove_areas()->find($slug)?->url() ?? (page('impact-areas')?->url() ?? url());
+}

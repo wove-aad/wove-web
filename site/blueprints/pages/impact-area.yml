@@ -1,0 +1,59 @@
+title: Impact area
+icon: globe
+options:
+  create:
+    '*': false
+    webmanager: true
+    admin: true
+  update:
+    '*': false
+    webmanager: true
+    admin: true
+  changeTitle:
+    '*': false
+    webmanager: true
+    admin: true
+  changeSlug:
+    '*': false
+    webmanager: true
+    admin: true
+  changeStatus:
+    '*': false
+    webmanager: true
+    admin: true
+  delete:
+    '*': false
+    webmanager: true
+    admin: true
+  duplicate:
+    '*': false
+    webmanager: true
+    admin: true
+
+tabs:
+  content:
+    label: Content
+    icon: text
+    columns:
+      main:
+        width: 2/3
+        fields:
+          statement: fields/statement
+          testimonials: fields/testimonials
+      side:
+        width: 1/3
+        fields:
+          colour:
+            label: Colour
+            type: select
+            required: true
+            options:
+              public-services: Public services
+              circular-economy: Circular economy
+              data-privacy: Data and privacy
+              arts-culture: Arts and culture
+              education: Education
+              mission-led: Mission-led organisations
+              futures: Futures
+          contact: fields/contact
+  seo: tabs/seo

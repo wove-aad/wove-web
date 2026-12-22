@@ -1,2 +1,2 @@
-# Service pages may be stored under their own template name
+# Service pages keep their old template names (the tracked content files use them).
 extends: pages/service

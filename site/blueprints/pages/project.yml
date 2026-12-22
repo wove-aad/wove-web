@@ -1,0 +1,130 @@
+title: Project
+icon: briefcase
+num: date
+image:
+  query: page.cover.toFile ?? page.images.first
+  cover: true
+options:
+  create:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  update:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  changeTitle:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  changeSlug:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  changeStatus:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  delete:
+    '*': false
+    webmanager: true
+    admin: true
+  duplicate:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+tabs:
+  content:
+    label: Content
+    icon: text
+    columns:
+      main:
+        width: 2/3
+        fields:
+          intro:
+            label: Intro
+            type: textarea
+            buttons: false
+            size: small
+            help: One or two sentences under the title.
+          stats: fields/stats
+          wayHere:
+            label: The way here
+            type: textarea
+          wayThrough:
+            label: The way through
+            type: textarea
+          whatWeDid:
+            label: What we did
+            type: structure
+            help: Up to eight. Shows as tabs on desktop and an accordion on phones.
+            max: 8
+            columns:
+              label: true
+            fields:
+              label:
+                label: Tab name
+                type: text
+                required: true
+              title:
+                label: Heading
+                type: text
+                help: Leave empty to use the tab name.
+              text:
+                label: Text
+                type: textarea
+                buttons: false
+              image:
+                label: Image
+                type: files
+                multiple: false
+                uploads: image
+          wayForward:
+            label: The way forward
+            type: textarea
+          testimonials: fields/testimonials
+      side:
+        width: 1/3
+        sections:
+          details:
+            type: fields
+            fields:
+              client:
+                label: Client
+                type: pages
+                multiple: false
+                query: site.find('clients').children
+                required: true
+              area:
+                label: Impact area
+                type: pages
+                multiple: false
+                query: site.find('impact-areas').children
+                help: Leave empty to use the client’s area.
+              services: fields/services
+              summary:
+                label: Card line
+                type: text
+                help: The short line under the title on project cards.
+              cover: fields/cover
+              when:
+                label: When
+                type: text
+                placeholder: 2025 to 2026
+              date:
+                label: Date
+                type: date
+                default: today
+                help: Sets the order on the Work page, newest first.
+              contact: fields/contact
+          files:
+            type: files
+            label: Images
+            template: image
+  seo: tabs/seo

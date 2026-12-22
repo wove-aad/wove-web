@@ -1,0 +1,6 @@
+label: Cover image
+type: files
+multiple: false
+uploads: image
+query: page.images
+help: Landscape works best. Add alt text to the image.

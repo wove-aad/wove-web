@@ -1,0 +1,59 @@
+title: Testimonial
+icon: quote
+options:
+  create:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  update:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  changeTitle:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  changeSlug:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  changeStatus:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+  delete:
+    '*': false
+    webmanager: true
+    admin: true
+  duplicate:
+    '*': false
+    director: true
+    webmanager: true
+    admin: true
+
+tabs:
+  content:
+    label: Content
+    icon: text
+    fields:
+      quote:
+        label: Quote
+        type: textarea
+        buttons: false
+        required: true
+      name:
+        label: Name and role
+        type: text
+        required: true
+        placeholder: Name, Role, Organisation
+      client:
+        label: Client
+        type: pages
+        multiple: false
+        query: site.find('clients').children
+  seo: tabs/seo

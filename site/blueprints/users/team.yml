@@ -1,0 +1,42 @@
+title: Team
+description: Writes and publishes Wove Mind posts.
+home: /panel/pages/wove-mind
+permissions:
+  access:
+    panel: true
+    site: true
+    languages: false
+    system: false
+    users: false
+  site:
+    update: false
+  pages:
+    access: true
+    create: true
+    read: true
+    update: true
+    delete: false
+    changeSlug: true
+    changeStatus: true
+    changeTemplate: false
+    changeTitle: true
+    duplicate: false
+    move: false
+    preview: true
+    sort: false
+  files:
+    create: true
+    read: true
+    update: true
+    replace: true
+    delete: true
+    changeName: true
+  user:
+    changeEmail: true
+    changeLanguage: true
+    changeName: true
+    changePassword: true
+    changeRole: false
+    delete: false
+    update: true
+  users: false

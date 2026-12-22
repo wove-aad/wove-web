@@ -1,0 +1,14 @@
+type: group
+fields:
+  contact:
+    label: Contact person
+    type: pages
+    multiple: false
+    query: site.find('people').children
+    width: 1/2
+    help: Leave empty to use the site’s default contact.
+  contactPrompt:
+    label: Contact line
+    type: text
+    width: 1/2
+    placeholder: Have a project in mind?

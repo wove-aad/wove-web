@@ -1,0 +1,4 @@
+# The old Contributor role, kept so existing accounts still work.
+# Move each Contributor to Team in Users, then delete this file.
+title: Contributor (move to Team)
+extends: users/team

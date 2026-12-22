@@ -61,8 +61,15 @@ return [
             ],
         ]
     ],
-    'sitemap.ignore' => ['mediastore', 'error'],
+    'sitemap.ignore' => ['error', 'announcements', 'testimonials'],
     'routes' => [
+        // Old addresses from the 2026 site. 301 so search engines move with them.
+        ['pattern' => 'team', 'action' => fn () => go('people', 301)],
+        ['pattern' => 'our-work', 'action' => fn () => go('work', 301)],
+        ['pattern' => 'sector', 'action' => fn () => go('impact-areas', 301)],
+        ['pattern' => 'sector/(:any)', 'action' => fn ($slug) => go(wove_old_area($slug), 301)],
+        ['pattern' => 'tag/(:any)', 'action' => fn ($slug) => go(wove_old_area($slug), 301)],
+        ['pattern' => 'services/(:any)/(:all)', 'action' => fn ($service) => go('services/' . $service, 301)],
         [
             'pattern' => 'robots.txt',
             'action'  => function () {

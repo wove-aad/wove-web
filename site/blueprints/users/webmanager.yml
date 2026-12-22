@@ -1,0 +1,24 @@
+title: Web manager
+description: Clients, impact areas, people, pages and publishing everything.
+home: /panel/site
+permissions:
+  access:
+    panel: true
+    site: true
+    languages: true
+    system: false
+    users: false
+  site:
+    update: true
+  pages: true
+  files: true
+  languages: true
+  user:
+    changeEmail: true
+    changeLanguage: true
+    changeName: true
+    changePassword: true
+    changeRole: false
+    delete: false
+    update: true
+  users: false

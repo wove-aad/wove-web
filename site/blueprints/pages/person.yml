@@ -1,0 +1,58 @@
+title: Person
+icon: user
+image:
+  query: page.cover.toFile
+  cover: true
+  ratio: 3/4
+options:
+  create:
+    '*': false
+    webmanager: true
+    admin: true
+  update:
+    '*': false
+    webmanager: true
+    admin: true
+  changeTitle:
+    '*': false
+    webmanager: true
+    admin: true
+  changeSlug:
+    '*': false
+    webmanager: true
+    admin: true
+  changeStatus:
+    '*': false
+    webmanager: true
+    admin: true
+  delete:
+    '*': false
+    webmanager: true
+    admin: true
+  duplicate:
+    '*': false
+    webmanager: true
+    admin: true
+
+tabs:
+  content:
+    label: Content
+    icon: text
+    columns:
+      main:
+        width: 2/3
+        fields:
+          role:
+            label: Role
+            type: text
+          bio:
+            label: Bio
+            type: textarea
+      side:
+        width: 1/3
+        fields:
+          cover:
+            extends: fields/cover
+            label: Photo
+            help: Portrait, 3 by 4. Add alt text.
+  seo: tabs/seo

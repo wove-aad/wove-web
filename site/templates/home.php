@@ -60,21 +60,25 @@ snippet('header');
 <?php if ($lead): ?>
 <section class="section wrapper" aria-labelledby="home-projects">
   <div class="section__head"><?php snippet('components/section-header', ['label' => 'Recent projects', 'heading' => $page->projectsStatement()->or('For over 20 years, we have used human-centred design to help public institutions, cultural organisations and mission-led companies turn ambition into action.')->value(), 'link' => ['label' => 'All projects', 'url' => page('work')?->url()], 'id' => 'home-projects']) ?></div>
-  <div class="home-projects">
-    <a class="home-projects__lead" href="<?= $lead->url() ?>">
-      <span class="home-projects__image"><?php snippet('components/media', ['image' => wove_cover($lead), 'ratio' => 3 / 2, 'sizes' => '(min-width: 1024px) 60vw, 100vw']) ?></span>
-<?php if ($s = wove_services($lead)[0] ?? null): ?>
-      <?php snippet('components/tag', ['service' => $s]) ?>
+  <div class="home-projects" data-project-preview>
+    <div class="home-projects__leads">
+<?php foreach ($projects->limit(5) as $project): $n = $projects->indexOf($project); ?>
+      <a class="home-projects__lead" href="<?= $project->url() ?>"<?= $n ? ' hidden' : '' ?>>
+        <span class="home-projects__image"><?php snippet('components/media', ['image' => wove_cover($project), 'ratio' => 3 / 2, 'sizes' => '(min-width: 1024px) 60vw, 100vw']) ?></span>
+<?php if ($s = wove_services($project)[0] ?? null): ?>
+        <?php snippet('components/tag', ['service' => $s]) ?>
 <?php endif ?>
-      <span class="home-projects__title"><?= $lead->title()->html() ?></span>
-<?php if ($lead->intro()->isNotEmpty()): ?>
-      <span class="home-projects__excerpt"><?= $lead->intro()->excerpt(160) ?></span>
+        <span class="home-projects__title"><?= $project->title()->html() ?></span>
+<?php if ($project->intro()->isNotEmpty()): ?>
+        <span class="home-projects__excerpt"><?= $project->intro()->excerpt(160) ?></span>
 <?php endif ?>
-      <span class="home-projects__link">Read the project <span aria-hidden="true">→</span></span>
-    </a>
+        <span class="home-projects__link">Read the project <span aria-hidden="true">→</span></span>
+      </a>
+<?php endforeach ?>
+    </div>
     <div class="home-projects__list">
-<?php foreach ($projects->not($lead)->limit(4) as $project): ?>
-      <?php snippet('components/project-list-item', ['url' => $project->url(), 'service' => wove_services($project)[0] ?? null, 'title' => $project->title()->value()]) ?>
+<?php foreach ($projects->limit(5) as $project): $n = $projects->indexOf($project); ?>
+      <?php snippet('components/project-list-item', ['url' => $project->url(), 'service' => wove_services($project)[0] ?? null, 'title' => $project->title()->value(), 'active' => $n === 0]) ?>
 <?php endforeach ?>
     </div>
   </div>
@@ -126,4 +130,4 @@ snippet('header');
   <h2 class="home-contact__title" id="home-contact"><?= $page->contactPrompt()->or('Have a project in mind?')->html() ?></h2>
   <?php snippet('components/button', ['label' => 'Get in touch', 'url' => page('contact')?->url() ?? url('contact')]) ?>
 </section>
-<?php snippet('footer', ['scripts' => ['testimonial', 'carousel']]) ?>
+<?php snippet('footer', ['scripts' => ['testimonial', 'carousel', 'project-preview']]) ?>

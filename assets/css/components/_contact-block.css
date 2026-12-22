@@ -9,9 +9,18 @@
   @media (min-width: 1024px) {
     flex-direction: row;
     justify-content: space-between;
-    align-items: flex-end;
-    padding: var(--space-2xl);
+    align-items: center;
+    padding: var(--space-xl) var(--space-2xl);
   }
 }
-.contact-block__prompt { margin-block-end: var(--space-m); font: var(--text-title-l); }
+.contact-block__person { display: flex; align-items: center; gap: var(--space-l); }
+.contact-block__avatar {
+  flex: none;
+  inline-size: var(--size-avatar-l);
+  block-size: var(--size-avatar-l);
+  border-radius: 50%;
+  background: var(--color-line-default);
+  object-fit: cover;
+}
+.contact-block__prompt { margin-block-end: var(--space-xs); font: var(--text-title-l); }
 .contact-block__name { font: var(--text-ui); }

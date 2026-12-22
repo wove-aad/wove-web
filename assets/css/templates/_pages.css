@@ -1,0 +1,60 @@
+/* Layout for single page types: post article, person, people grid, work, contact. */
+.article {
+  max-inline-size: calc(var(--width-article) + 2 * var(--space-gutter));
+  font: var(--text-body);
+  & > * + * { margin-block-start: var(--space-m); }
+  & h2, & h3 { margin-block-start: var(--space-xl); font: var(--text-title-s); }
+  & blockquote {
+    margin-block: var(--space-2xl);
+    font: var(--text-heading);
+    letter-spacing: var(--tracking-heading);
+    text-align: center;
+    & footer { margin-block-start: var(--space-m); font: var(--text-ui-bold); }
+  }
+  & figure { margin-block: var(--space-xl); }
+  & figure img { border-radius: var(--radius-l); }
+  & figcaption { margin-block-start: var(--space-s); font: var(--text-small); color: var(--color-ink-muted); }
+  & ul, & ol { padding-inline-start: var(--space-l); }
+}
+.article__author { padding-block-start: var(--space-xl); }
+
+.grid--people {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  @media (min-width: 1024px) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.person {
+  display: grid;
+  gap: var(--space-xl);
+  padding-block: var(--space-xl) 0;
+  @media (min-width: 1024px) { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-section); }
+}
+.person__image { border-radius: var(--radius-l); overflow: hidden; }
+.person__name { font: var(--text-page-title); letter-spacing: var(--tracking-page-title); }
+.person__role { font: var(--text-title-s); }
+
+.work__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-m);
+}
+.work__more { display: flex; justify-content: center; margin-block-start: var(--space-2xl); }
+
+.contact {
+  display: grid;
+  gap: var(--space-2xl);
+  @media (min-width: 1024px) { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-section); }
+}
+.contact__forms { display: grid; gap: var(--space-2xl); }
+.contact-form {
+  padding: var(--space-xl);
+  border-radius: var(--radius-l);
+  background: var(--color-surface-card);
+  & form { max-inline-size: 36rem; }
+  & .stack > * + * { margin-block-start: var(--space-l); }
+}
+.contact-form__heading { margin-block-end: var(--space-l); font: var(--text-title-m); }
+.contact-form__message { margin-block-end: var(--space-l); font: var(--text-ui-medium); }
+.contact-form__message--error { color: var(--color-feedback-error); }

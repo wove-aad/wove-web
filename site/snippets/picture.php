@@ -20,7 +20,7 @@
  *   so images are never upscaled.
  * - SVGs, GIFs (to keep animation) and other files Kirby can't resize are
  *   output as a plain <img> of the original.
- * - `picture { display: contents }` in site.css keeps the wrapper out of
+ * - `picture { display: contents }` in base/_media.css keeps the wrapper out of
  *   layout, so existing `.parent img` and flex/grid rules still apply.
  */
 

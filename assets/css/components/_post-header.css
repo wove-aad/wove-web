@@ -1,0 +1,18 @@
+.post-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-l);
+  padding-block: var(--space-xl) var(--space-2xl);
+  text-align: center;
+}
+.post-header__meta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-s); font: var(--text-small); color: var(--color-ink-muted); }
+.post-header__pill {
+  padding: var(--space-xs) calc(var(--space-s) + var(--space-xs));
+  border-radius: var(--radius-pill);
+  background: var(--area-light, var(--color-surface-warm));
+  color: var(--color-ink-default);
+  font: var(--text-small-bold);
+}
+.post-header__title { max-inline-size: var(--width-text); font: var(--text-page-title); letter-spacing: var(--tracking-page-title); }
+.post-header__lead { max-inline-size: var(--width-article); font: var(--text-lead); }

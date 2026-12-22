@@ -36,3 +36,6 @@ main:focus { outline: none; }
 
 /* Component preview page only. */
 .preview__name { font: var(--text-small-bold); color: var(--color-ink-muted); }
+
+/* Impact area and client pages: the area's light tone runs behind the navigation and page header. */
+.has-colour-top .site-header { background: var(--area-light); }

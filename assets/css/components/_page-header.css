@@ -1,5 +1,5 @@
-/* The kicker and title start at the same place on every page; the title sets the height. */
-.page-header { padding-block: var(--space-section) var(--space-2xl); }
+/* The kicker and title start at the same place on every page (space-section-tight from the header); the title sets the height. */
+.page-header { padding-block: var(--space-section-tight) var(--space-2xl); }
 .page-header--coloured { padding-block-end: var(--space-section); background: var(--area-light, var(--color-surface-warm)); }
 .page-header__inner {
   display: grid;

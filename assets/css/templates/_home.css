@@ -118,7 +118,7 @@
 .home-areas__links { padding-block-start: var(--space-s); @media (min-width: 1024px) { padding-block-start: var(--space-2xl); } }
 .home-areas {
   margin-block-start: var(--space-section);
-  padding-block: var(--space-section);
+  padding-block: var(--space-section-tight);
   background: var(--area-light, var(--color-feature-mint));
 }
 .home-areas__feature {

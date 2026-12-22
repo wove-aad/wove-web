@@ -3,7 +3,7 @@
   flex-direction: column;
   align-items: center;
   gap: var(--space-l);
-  padding-block: var(--space-section) var(--space-2xl);
+  padding-block: var(--space-section-tight) var(--space-2xl);
   text-align: center;
 }
 .post-header__meta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-s); font: var(--text-small); color: var(--color-ink-muted); }

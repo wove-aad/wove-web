@@ -86,29 +86,31 @@ snippet('header');
 <?php endif ?>
 
 <?php $areas = wove_areas(); if ($areas->isNotEmpty()): ?>
-<section class="home-areas <?= wove_area_class($area) ?>" aria-labelledby="home-areas">
-  <div class="wrapper">
-    <div class="home-areas__head">
-      <?php snippet('components/section-header', ['label' => 'Impact areas', 'heading' => $page->areasStatement()->or('We deliver change for clients right across Irish society.')->value(), 'id' => 'home-areas']) ?>
-      <div class="cluster">
+<section class="section wrapper" aria-labelledby="home-areas">
+  <div class="home-areas__head">
+    <?php snippet('components/section-header', ['label' => 'Impact areas', 'heading' => $page->areasStatement()->or('We deliver change for clients right across Irish society.')->value(), 'id' => 'home-areas']) ?>
+    <div class="cluster home-areas__links">
 <?php foreach ($areas as $a): ?>
-        <?php snippet('components/impact-area-link', ['label' => $a->title()->value(), 'url' => $a->url(), 'selected' => $area?->is($a)]) ?>
+      <?php snippet('components/impact-area-link', ['label' => $a->title()->value(), 'url' => $a->url(), 'dot' => wove_area_class($a)]) ?>
 <?php endforeach ?>
-        <?php snippet('components/text-link', ['label' => 'All impact areas', 'url' => page('impact-areas')?->url()]) ?>
-      </div>
+      <?php snippet('components/text-link', ['label' => 'All impact areas', 'url' => page('impact-areas')?->url()]) ?>
     </div>
-<?php if ($area && $areaWork): ?>
+  </div>
+</section>
+<?php endif ?>
+<?php if ($area && $areaWork): $areaClient = $areaWork->client()->toPage(); ?>
+<section class="home-areas <?= wove_area_class($area) ?>" aria-labelledby="home-spotlight">
+  <div class="wrapper">
     <div class="home-areas__feature">
       <div class="home-areas__text">
-        <p class="home-areas__kicker"><span class="post-header__pill">Featured from <?= $area->title()->html() ?></span> <?= $areaWork->client()->toPage()?->title()->html() ?></p>
-        <h3 class="home-areas__question"><?= $page->areaQuestion()->or($areaWork->title())->html() ?></h3>
+        <p class="home-areas__kicker"><span class="post-header__pill">Project spotlight</span> <?= $areaClient?->title()->html() ?></p>
+        <h2 class="home-areas__question" id="home-spotlight"><?= $page->areaQuestion()->or($areaWork->title())->html() ?></h2>
         <p class="home-areas__body"><?= $areaWork->intro()->excerpt(160) ?></p>
-<?php $areaClient = $areaWork->client()->toPage(); ?>
         <?php snippet('components/text-link', $areaClient
           ? ['label' => 'Read about our work with ' . $areaClient->title()->value(), 'url' => $areaClient->url()]
           : ['label' => 'See the full project', 'url' => $areaWork->url()]) ?>
       </div>
-      <div class="home-areas__image"><?php snippet('components/media', ['image' => wove_cover($areaWork), 'ratio' => 4 / 3, 'sizes' => '(min-width: 1024px) 40vw, 100vw']) ?></div>
+      <div class="home-areas__image"><?php snippet('components/media', ['image' => wove_cover($areaWork), 'ratio' => 4 / 5, 'sizes' => '(min-width: 1024px) 30vw, 100vw']) ?></div>
     </div>
 <?php if ($areaProjects && $areaProjects->isNotEmpty()): ?>
     <ul class="home-areas__posts" aria-label="More projects in <?= $area->title()->html() ?>">
@@ -116,7 +118,6 @@ snippet('header');
       <li><a href="<?= $project->url() ?>"><span class="home-areas__post-title"><?= $project->title()->html() ?></span><span class="home-areas__post-meta"><?= html(implode(' · ', array_filter([$project->client()->toPage()?->title()->value(), implode(', ', array_map('ucfirst', wove_services($project)))]))) ?></span></a></li>
 <?php endforeach ?>
     </ul>
-<?php endif ?>
 <?php endif ?>
   </div>
 </section>

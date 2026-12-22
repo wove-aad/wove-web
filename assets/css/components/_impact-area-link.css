@@ -12,3 +12,11 @@
   &:hover .pill__label { text-decoration: underline; }
   &.is-selected { background: var(--color-surface-inverse); color: var(--color-accent-on-action); }
 }
+.pill__dot {
+  flex: none;
+  inline-size: var(--size-dot);
+  block-size: var(--size-dot);
+  border-radius: var(--radius-pill);
+  background: var(--area-light, var(--color-surface-warm));
+  box-shadow: inset 0 0 0 1px var(--color-line-default);
+}

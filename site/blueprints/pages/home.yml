@@ -75,6 +75,7 @@ tabs:
             multiple: false
             query: site.find('work').children
             width: 1/2
+            help: Its client is named in the band, and the link goes to the client page.
           areaQuestion:
             label: Featured question
             type: text

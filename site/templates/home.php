@@ -99,7 +99,10 @@ snippet('header');
         <p class="home-areas__kicker"><span class="post-header__pill">Featured from <?= $area->title()->html() ?></span> <?= $areaWork->client()->toPage()?->title()->html() ?></p>
         <h3 class="home-areas__question"><?= $page->areaQuestion()->or($areaWork->title())->html() ?></h3>
         <p class="home-areas__body"><?= $areaWork->intro()->excerpt(160) ?></p>
-        <?php snippet('components/text-link', ['label' => 'See the full project', 'url' => $areaWork->url()]) ?>
+<?php $areaClient = $areaWork->client()->toPage(); ?>
+        <?php snippet('components/text-link', $areaClient
+          ? ['label' => 'Read about our work with ' . $areaClient->title()->value(), 'url' => $areaClient->url()]
+          : ['label' => 'See the full project', 'url' => $areaWork->url()]) ?>
       </div>
       <div class="home-areas__image"><?php snippet('components/media', ['image' => wove_cover($areaWork), 'ratio' => 4 / 3, 'sizes' => '(min-width: 1024px) 40vw, 100vw']) ?></div>
     </div>

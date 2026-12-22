@@ -1,0 +1,38 @@
+name: Checks
+
+on:
+  pull_request:
+    branches: [dev, main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Lint, tokens and colours
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          coverage: none
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: PHP syntax
+        run: |
+          find site index.php -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
+
+      - name: tokens.css matches design/tokens.json
+        run: node tools/build-tokens.mjs --check
+
+      - name: No hex colours outside tokens.css
+        run: |
+          if grep -rnE '#[0-9a-fA-F]{3,8}\b' assets/css --include='*.css' | grep -v '^assets/css/tokens.css:'; then
+            echo "Use a colour token from tokens.css instead of a hex value."
+            exit 1
+          fi

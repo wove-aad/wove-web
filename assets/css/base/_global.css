@@ -1,0 +1,40 @@
+/* Page-wide defaults, from the tokens only. */
+body {
+  background: var(--color-surface-page);
+  color: var(--color-ink-default);
+  font: var(--text-body);
+}
+a { color: inherit; text-underline-offset: 0.2em; }
+
+/* One focus ring everywhere: 2px action with a 4px page-colour gap. */
+:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px var(--color-surface-page), 0 0 0 6px var(--color-accent-action);
+}
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: var(--space-gutter);
+  inset-block-start: var(--space-s);
+  z-index: 10;
+  padding: var(--space-s) var(--space-m);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-inverse);
+  color: var(--color-accent-on-action);
+  font: var(--text-ui-bold);
+  transform: translateY(-200%);
+}
+.skip-link:focus-visible { transform: none; }
+
+main:focus { outline: none; }
+
+/* Plain shell until the real header and footer components land on day 2. */
+.site-header, .site-footer, main > * {
+  padding-inline: var(--space-gutter);
+}
+.site-header { padding-block: var(--space-l); font: var(--text-title-m); }
+.site-footer { padding-block: var(--space-section); font: var(--text-small); }
+main > * { padding-block-start: var(--space-section); }
+
+.flow > * + * { margin-block-start: var(--space-m); }
+.flow h1 { font: var(--text-page-title); letter-spacing: var(--tracking-page-title); }

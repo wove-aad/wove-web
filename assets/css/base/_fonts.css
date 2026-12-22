@@ -1,0 +1,8 @@
+/* Self-hosted fonts. Ballinger is licensed to Wove; Instrument Serif and DM Mono are OFL (see assets/fonts). */
+@font-face { font-family: "Ballinger"; src: url("../../fonts/Ballinger-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Ballinger"; src: url("../../fonts/Ballinger-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Ballinger"; src: url("../../fonts/Ballinger-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Ballinger"; src: url("../../fonts/Ballinger-Black.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url("../../fonts/InstrumentSerif-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url("../../fonts/InstrumentSerif-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "DM Mono"; src: url("../../fonts/DMMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }

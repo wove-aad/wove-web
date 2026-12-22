@@ -9,8 +9,9 @@
 .page-header__inner {
   display: grid;
   gap: var(--space-xl);
+  /* The side column is only kept when there is a news card. */
   @media (min-width: 1024px) {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 27rem);
+    &:has(.page-header__news) { grid-template-columns: minmax(0, 1fr) minmax(0, var(--width-aside)); }
     align-items: end;
     gap: calc(var(--space-2xl) + var(--space-s));
   }
@@ -23,5 +24,5 @@
   background: var(--area-light, var(--color-surface-warm));
   font: var(--text-small-bold);
 }
-.page-header__statement { font: var(--text-page-title); letter-spacing: var(--tracking-page-title); max-inline-size: var(--width-text); }
+.page-header__statement { font: var(--text-page-title); letter-spacing: var(--tracking-page-title); max-inline-size: var(--width-title); }
 .page-header__lead { margin-block-start: var(--space-l); font: var(--text-lead); max-inline-size: var(--width-article); }

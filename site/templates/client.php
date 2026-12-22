@@ -14,10 +14,10 @@ snippet('header', ['current' => 'work', 'bodyClass' => trim(wove_area_class($are
 ]) ?>
 
 <?php if ($page->intro()->isNotEmpty()): ?>
-<section class="section wrapper"><?php snippet('components/split-text', ['label' => 'In short', 'text' => $page->intro()->kt()]) ?></section>
+<section class="section section--tight wrapper"><?php snippet('components/split-text', ['label' => 'In short', 'text' => $page->intro()->kt()]) ?></section>
 <?php endif ?>
 
-<?php snippet('sections/stats', ['stats' => $page->stats()->toStructure()]) ?>
+<?php snippet('sections/stats', ['stats' => $page->stats()->toStructure(), 'tight' => true]) ?>
 <?php snippet('sections/projects', ['projects' => $projects, 'columns' => 2, 'heading' => 'Projects']) ?>
 
 <?php $quotes = wove_testimonials($page->testimonials()->toPages()); if ($quotes): ?>

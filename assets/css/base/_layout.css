@@ -5,6 +5,7 @@
   padding-inline: var(--space-gutter);
 }
 .section { padding-block-start: var(--space-section); }
+.section--tight { padding-block-start: var(--space-section-tight); }
 .section--padded { padding-block: var(--space-section); }
 .section__head { margin-block-end: var(--space-heading); }
 

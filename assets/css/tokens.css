@@ -64,9 +64,11 @@
   --size-dot: 10px;
   --size-card-post-height: 560px;
   --width-page: 1808px;
+  --width-title: 1280px;
   --width-text: 1080px;
   --width-article: 720px;
   --width-measure: 560px;
+  --width-aside: 384px;
   --layout-hero-min-height: 80svh;
   --motion-quick: 200ms;
   --motion-gentle: 400ms;
@@ -108,6 +110,7 @@
   --space-gutter: 20px;
   --space-gap: 16px;
   --space-section: 96px;
+  --space-section-tight: 48px;
   --space-heading: 32px;
   --grid-columns: 4;
   --size-post-card: 440px;
@@ -134,6 +137,7 @@
     --space-gutter: 32px;
     --space-gap: 20px;
     --space-section: 128px;
+    --space-section-tight: 64px;
     --space-heading: 40px;
     --grid-columns: 8;
     --size-post-card: 560px;
@@ -161,6 +165,7 @@
     --space-gutter: 40px;
     --space-gap: 24px;
     --space-section: 160px;
+    --space-section-tight: 80px;
     --space-heading: 48px;
     --grid-columns: 12;
     --size-post-card: 560px;
@@ -188,6 +193,7 @@
     --space-gutter: 56px;
     --space-gap: 24px;
     --space-section: 192px;
+    --space-section-tight: 96px;
     --space-heading: 56px;
     --grid-columns: 12;
     --size-post-card: 560px;

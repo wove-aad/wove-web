@@ -21,10 +21,10 @@ snippet('header', ['current' => 'work', 'bodyClass' => wove_area_class($area)]);
 <?php endif ?>
 
 <?php if ($page->inShort()->isNotEmpty()): ?>
-<section class="section wrapper"><?php snippet('components/split-text', ['label' => 'In short', 'text' => $page->inShort()->kt()]) ?></section>
+<section class="section section--tight wrapper"><?php snippet('components/split-text', ['label' => 'In short', 'text' => $page->inShort()->kt()]) ?></section>
 <?php endif ?>
 
-<?php snippet('sections/stats', ['stats' => $page->stats()->toStructure()]) ?>
+<?php snippet('sections/stats', ['stats' => $page->stats()->toStructure(), 'tight' => true]) ?>
 
 <?php foreach (['wayHere' => 'The way here', 'wayThrough' => 'The way through'] as $field => $label): ?>
 <?php if ($page->$field()->isNotEmpty()): ?>

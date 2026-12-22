@@ -1,8 +1,10 @@
 .post-header {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
   gap: var(--space-l);
+  min-block-size: var(--layout-hero-min-height);
   padding-block: var(--space-xl) var(--space-2xl);
   text-align: center;
 }

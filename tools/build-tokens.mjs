@@ -45,11 +45,12 @@ for (const [path, node] of tokens(t.color)) add(`color-${path.map(kebab).join('-
 for (const [path, node] of tokens(t.font.family)) add(`font-${kebab(path.join('-'))}`, fontStack(val(node)));
 for (const [path, node] of tokens(t.font.weight)) add(`weight-${kebab(path.join('-'))}`, val(node));
 
-// Space, radius, size, motion, content width
+// Space, radius, size, motion, content width, layout
 for (const [path, node] of tokens(t.space)) add(`space-${path.map(kebab).join('-')}`, val(node));
 for (const [path, node] of tokens(t.radius)) add(`radius-${path.map(kebab).join('-')}`, val(node));
 for (const [path, node] of tokens(t.size)) add(`size-${path.map(kebab).join('-')}`, val(node));
 for (const [path, node] of tokens(t.contentWidth)) add(`width-${path.map(kebab).join('-')}`, val(node));
+for (const [path, node] of tokens(t.layout)) add(`layout-${path.map(kebab).join('-')}`, val(node));
 for (const [path, node] of tokens(t.motion)) {
   const v = val(node);
   add(`motion-${path.map(kebab).join('-')}`, Array.isArray(v) ? `cubic-bezier(${v.join(', ')})` : v);

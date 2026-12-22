@@ -1,4 +1,10 @@
-.page-header { padding-block: var(--space-xl) var(--space-2xl); }
+.page-header {
+  display: flex;
+  align-items: center;
+  min-block-size: var(--layout-hero-min-height);
+  padding-block: var(--space-xl) var(--space-2xl);
+  & .page-header__inner { inline-size: 100%; }
+}
 .page-header--coloured { background: var(--area-light, var(--color-surface-warm)); }
 .page-header__inner {
   display: grid;

@@ -9,19 +9,10 @@
 .page-header__inner {
   display: grid;
   gap: var(--space-xl);
-  /* A second column only when there is a news card. */
   @media (min-width: 1024px) {
-    /* The title runs the full width; the news card sits beside the intro below it. */
-    &:has(.page-header__news) {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 27rem);
-      align-items: end;
-      column-gap: calc(var(--space-2xl) + var(--space-s));
-      row-gap: 0;
-      & .page-header__text { display: contents; }
-      & .page-header__kicker, & .page-header__statement { grid-column: 1 / -1; }
-      & .page-header__lead { grid-column: 1; }
-      & .page-header__news { grid-column: 2; margin-block-start: var(--space-xl); }
-    }
+    grid-template-columns: minmax(0, 1fr) minmax(0, 27rem);
+    align-items: end;
+    gap: calc(var(--space-2xl) + var(--space-s));
   }
 }
 .page-header__kicker { margin-block-end: var(--space-m); font: var(--text-ui-bold); }
@@ -32,6 +23,5 @@
   background: var(--area-light, var(--color-surface-warm));
   font: var(--text-small-bold);
 }
-/* Measure in em, so it scales with the page title size (about 25 characters a line). */
-.page-header__statement { max-inline-size: 12em; font: var(--text-page-title); letter-spacing: var(--tracking-page-title); }
+.page-header__statement { font: var(--text-page-title); letter-spacing: var(--tracking-page-title); max-inline-size: var(--width-text); }
 .page-header__lead { margin-block-start: var(--space-l); font: var(--text-lead); max-inline-size: var(--width-article); }

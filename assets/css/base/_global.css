@@ -44,6 +44,6 @@ main:focus { outline: none; }
 .reveal {
   opacity: 0;
   translate: 0 var(--motion-reveal-distance);
-  transition: opacity var(--motion-reveal) var(--motion-easing), translate var(--motion-reveal) var(--motion-easing);
+  transition: opacity var(--motion-reveal) var(--motion-easing-out), translate var(--motion-reveal) var(--motion-easing-out);
 }
 .reveal.is-revealed { opacity: 1; translate: 0 0; }

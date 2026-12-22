@@ -72,8 +72,9 @@
   --motion-testimonial-interval: 6s;
   --motion-fade: 300ms;
   --motion-easing: cubic-bezier(0.25, 0.1, 0.25, 1);
-  --motion-reveal: 700ms;
-  --motion-reveal-distance: 24px;
+  --motion-reveal: 1000ms;
+  --motion-reveal-distance: 32px;
+  --motion-easing-out: cubic-bezier(0.22, 1, 0.36, 1);
   --text-display: 400 var(--size-display)/0.88 "Instrument Serif", serif;
   --tracking-display: -4px;
   --text-cta: 400 var(--size-cta)/1 "Instrument Serif", serif;

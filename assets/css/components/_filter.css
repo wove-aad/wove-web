@@ -31,3 +31,8 @@
   & a { display: block; padding: calc(var(--space-s) + var(--space-xs)) calc(var(--space-m) + var(--space-xs)); font: var(--text-ui); text-decoration: none; }
   & a:hover { text-decoration: underline; }
 }
+
+/* Results fade in after a filter changes them in place (assets/js/filter.js). */
+[data-filter-results].is-updated .grid,
+[data-filter-results].is-updated .posts__rows { animation: wove-fade var(--motion-gentle) var(--motion-easing); }
+[data-filter-results][aria-busy="true"] { opacity: 0.6; transition: opacity var(--motion-quick) var(--motion-easing); }

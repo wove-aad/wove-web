@@ -17,6 +17,6 @@
 .feature--coral { background: var(--color-series-coral); }
 .feature__text { display: flex; flex-direction: column; gap: var(--space-m); }
 .feature__title { font: var(--text-title-l); }
-.feature__body { font: var(--text-ui); }
+.feature__body { font: var(--text-body); }
 .feature__link { font: var(--text-ui-bold); }
 .feature__image { display: block; border-radius: var(--radius-s); overflow: hidden; }

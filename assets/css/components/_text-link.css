@@ -1,6 +1,8 @@
 .text-link {
   font: var(--text-ui-bold);
   color: var(--color-ink-default);
+  flex: none;
+  white-space: nowrap;
   text-decoration: none;
   &:hover { text-decoration: underline; }
 }

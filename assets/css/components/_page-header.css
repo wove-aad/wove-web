@@ -1,7 +1,6 @@
 .page-header {
   display: flex;
-  /* Tall header with the content at the bottom, so what follows starts just below it. */
-  align-items: flex-end;
+  align-items: center;
   min-block-size: var(--layout-hero-min-height);
   padding-block: var(--space-xl) var(--space-2xl);
   & .page-header__inner { inline-size: 100%; }

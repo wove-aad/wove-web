@@ -11,7 +11,7 @@
 .testimonial--section { background: var(--area-dark, var(--color-surface-warm)); padding-block: var(--space-section); }
 .testimonial--section .testimonial__card { background: transparent; padding: 0; border-radius: 0; }
 .testimonial__item { display: flex; flex-direction: column; gap: var(--space-xl); }
-.testimonial__quote { margin: 0; font: var(--text-heading); letter-spacing: -0.015em; max-inline-size: 62rem; }
+.testimonial__quote { margin: 0; font: var(--text-heading); letter-spacing: var(--tracking-heading); max-inline-size: 62rem; }
 .testimonial__name { font: var(--text-ui-bold); }
 .testimonial__pause {
   align-self: flex-end;

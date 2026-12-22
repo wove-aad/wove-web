@@ -1,4 +1,4 @@
-/* Entry stylesheet. Order: tokens, base, layout, then components. */
+/* Entry stylesheet. Order: tokens, base, layout, components, then page templates. */
 @import url("tokens.css");
 @import url("base/_fonts.css");
 @import url("base/_reset.css");
@@ -30,3 +30,9 @@
 @import url("components/_navigation.css");
 @import url("components/_footer.css");
 @import url("components/_tab-list.css");
+@import url("components/_post-header.css");
+@import url("components/_feature.css");
+@import url("components/_form-field.css");
+@import url("templates/_sections.css");
+@import url("templates/_home.css");
+@import url("templates/_pages.css");

@@ -51,7 +51,7 @@ Kirby 5 site for wove.group. Rebuild started January 2027. Keep this file short:
 ## Content model
 
 Page types: home, service, impact area, client, project, Wove Mind post, people, person, announcement, jobs, contact, default, error.
-Projects, clients, posts, people, testimonials and announcements are separate lists. Pages pull from them.
+Projects, clients, posts, people, testimonials and announcements are separate lists. Pages pull from them. Fields: `docs/content-model.md`.
 
 Roles: Team (writes Wove Mind posts), Director (projects and announcements), Web manager (clients, impact areas, people, pages, publishing).
 

@@ -41,9 +41,17 @@ return function ($kirby, $page) {
             go($page->url() . '?sent=' . $type . '#' . $route['anchor']);
         }
 
-        if (csrf(get('csrf')) !== true) {
+        // Rate limit: 5 sends per visitor per 10 minutes. The IP is hashed, never stored.
+        $cache = $kirby->cache('wove.site.contact');
+        $key   = hash('sha256', $kirby->visitor()->ip() . $kirby->root('index'));
+        $count = (int) $cache->get($key, 0);
+
+        if ($count >= 5) {
+            $error = 'Too many messages in a short time. Please wait a few minutes, or email us.';
+        } elseif (csrf(get('csrf')) !== true) {
             $error = 'Your session timed out. Please send the form again.';
         } else {
+            $cache->set($key, $count + 1, 10);
             foreach ($route['required'] as $key) {
                 if ($data[$key] === '') {
                     $error = 'Please fill in ' . strtolower($route['fields'][$key]) . '.';

@@ -28,7 +28,7 @@ $robotsContent = (in_array('noindex', $robots) ? 'noindex' : 'index') . ', ' . (
   <link rel="preload" href="/assets/fonts/InstrumentSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="<?= wove_asset('/assets/css/main.css') ?>">
 </head>
-<body>
+<body<?= !empty($bodyClass) ? ' class="' . html($bodyClass) . '"' : '' ?>>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <?php snippet('components/navigation', ['current' => $current ?? null]) ?>

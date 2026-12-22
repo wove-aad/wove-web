@@ -67,9 +67,13 @@
   --width-text: 1080px;
   --width-article: 720px;
   --width-measure: 560px;
+  --layout-hero-min-height: 80svh;
+  --layout-cards-visible: 2.5;
   --motion-testimonial-interval: 6s;
   --motion-fade: 300ms;
   --motion-easing: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --motion-reveal: 700ms;
+  --motion-reveal-distance: 24px;
   --text-display: 400 var(--size-display)/0.88 "Instrument Serif", serif;
   --tracking-display: -4px;
   --text-cta: 400 var(--size-cta)/1 "Instrument Serif", serif;
@@ -82,7 +86,7 @@
   --text-figure: 500 var(--size-figure)/1 Ballinger, sans-serif;
   --tracking-figure: -3px;
   --text-lead: 400 var(--size-lead)/1.36 Ballinger, sans-serif;
-  --text-body: 400 18px/1.5 Ballinger, sans-serif;
+  --text-body: 400 var(--size-body)/1.5 Ballinger, sans-serif;
   --text-ui: 400 16px/1.5 Ballinger, sans-serif;
   --text-ui-bold: 700 16px/1.5 Ballinger, sans-serif;
   --text-small: 400 14px/1.3 Ballinger, sans-serif;
@@ -102,48 +106,50 @@
   --text-ui-medium: 500 16px/1.3 Ballinger, sans-serif;
   --space-gutter: 20px;
   --space-gap: 16px;
-  --space-section: 72px;
-  --space-heading: 24px;
+  --space-section: 96px;
+  --space-heading: 32px;
   --grid-columns: 4;
   --size-post-card: 440px;
   --size-display: 64px;
   --size-cta: 56px;
   --size-feature: 56px;
   --size-heading: 40px;
-  --size-page-title: 48px;
+  --size-page-title: 56px;
   --size-title-l: 36px;
   --size-statement: 32px;
   --size-label: 28px;
   --size-figure: 56px;
-  --size-intro: 20px;
-  --size-lead: 18px;
+  --size-intro: 22px;
+  --size-lead: 20px;
   --size-title-m: 24px;
   --size-title-s: 20px;
   --size-title-serif: 24px;
+  --size-body: 18px;
 }
 
 @media (min-width: 768px) {
   :root {
     --space-gutter: 32px;
     --space-gap: 20px;
-    --space-section: 96px;
-    --space-heading: 32px;
+    --space-section: 128px;
+    --space-heading: 40px;
     --grid-columns: 8;
     --size-post-card: 560px;
     --size-display: 96px;
     --size-cta: 72px;
     --size-feature: 64px;
     --size-heading: 48px;
-    --size-page-title: 64px;
+    --size-page-title: 80px;
     --size-title-l: 44px;
     --size-statement: 36px;
     --size-label: 32px;
     --size-figure: 64px;
-    --size-intro: 22px;
-    --size-lead: 20px;
+    --size-intro: 26px;
+    --size-lead: 22px;
     --size-title-m: 28px;
     --size-title-s: 22px;
     --size-title-serif: 28px;
+    --size-body: 19px;
   }
 }
 
@@ -151,24 +157,25 @@
   :root {
     --space-gutter: 40px;
     --space-gap: 24px;
-    --space-section: 112px;
-    --space-heading: 40px;
+    --space-section: 160px;
+    --space-heading: 48px;
     --grid-columns: 12;
     --size-post-card: 560px;
     --size-display: 128px;
     --size-cta: 88px;
     --size-feature: 80px;
     --size-heading: 56px;
-    --size-page-title: 80px;
+    --size-page-title: 104px;
     --size-title-l: 48px;
     --size-statement: 40px;
     --size-label: 32px;
     --size-figure: 72px;
-    --size-intro: 24px;
-    --size-lead: 22px;
+    --size-intro: 28px;
+    --size-lead: 24px;
     --size-title-m: 30px;
     --size-title-s: 24px;
     --size-title-serif: 30px;
+    --size-body: 20px;
   }
 }
 
@@ -176,23 +183,24 @@
   :root {
     --space-gutter: 56px;
     --space-gap: 24px;
-    --space-section: 128px;
-    --space-heading: 40px;
+    --space-section: 192px;
+    --space-heading: 56px;
     --grid-columns: 12;
     --size-post-card: 560px;
     --size-display: 168px;
     --size-cta: 112px;
     --size-feature: 104px;
     --size-heading: 68px;
-    --size-page-title: 96px;
+    --size-page-title: 128px;
     --size-title-l: 56px;
     --size-statement: 44px;
     --size-label: 36px;
     --size-figure: 88px;
-    --size-intro: 26px;
-    --size-lead: 22px;
+    --size-intro: 32px;
+    --size-lead: 26px;
     --size-title-m: 30px;
     --size-title-s: 24px;
     --size-title-serif: 30px;
+    --size-body: 20px;
   }
 }

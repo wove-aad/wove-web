@@ -18,7 +18,7 @@
 .post-card__bg {
   position: absolute;
   inset: 0;
-  & .media { transition: transform var(--motion-fade) var(--motion-easing); }
+  & .media { transition: transform var(--motion-gentle) var(--motion-easing); }
 }
 .post-card__caption {
   display: flex;

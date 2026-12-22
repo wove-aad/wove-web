@@ -57,3 +57,6 @@
 .navigation__menu-studio { display: flex; flex-direction: column; gap: var(--space-s); border-block-start: 1px solid var(--color-line-default); }
 .navigation__menu-studio a { font: var(--text-title-s); font-weight: var(--weight-regular); }
 .navigation__menu a[aria-current="page"] { text-decoration: underline; }
+
+.navigation__menu:popover-open { animation: wove-fade var(--motion-gentle) var(--motion-easing); }
+.navigation__links a { transition: color var(--motion-quick) var(--motion-easing); }

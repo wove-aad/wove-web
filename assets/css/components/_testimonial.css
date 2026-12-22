@@ -33,3 +33,6 @@
   color: var(--color-ink-subtle);
   & .is-current { color: var(--color-ink-default); }
 }
+
+/* Each quote fades in as it rotates in. */
+.testimonial[data-testimonial] .testimonial__item:not([hidden]) { animation: wove-fade var(--motion-gentle) var(--motion-easing); }

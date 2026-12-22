@@ -40,10 +40,14 @@ main:focus { outline: none; }
 /* Impact area and client pages: the area's light tone runs behind the navigation and page header. */
 .has-colour-top .site-header { background: var(--area-light); }
 
+/* Motion: three speeds (quick, gentle, slow), two curves, one distance. Only opacity
+   and position change. Reduced motion turns it all off (base/_reset.css). */
+@keyframes wove-fade { from { opacity: 0; } }
+
 /* Fade-in as sections come into view (assets/js/reveal.js adds these classes). */
 .reveal {
   opacity: 0;
-  translate: 0 var(--motion-reveal-distance);
-  transition: opacity var(--motion-reveal) var(--motion-easing-out), translate var(--motion-reveal) var(--motion-easing-out);
+  translate: 0 var(--motion-distance);
+  transition: opacity var(--motion-slow) var(--motion-easing-out), translate var(--motion-slow) var(--motion-easing-out);
 }
 .reveal.is-revealed { opacity: 1; translate: 0 0; }

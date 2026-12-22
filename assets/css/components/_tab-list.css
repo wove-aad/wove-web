@@ -34,6 +34,7 @@
 }
 .tab-list__tabs { display: flex; flex-direction: column; }
 .tab-list__tab {
+  transition: color var(--motion-quick) var(--motion-easing);
   display: flex;
   justify-content: space-between;
   padding: var(--space-m) 0;
@@ -49,3 +50,6 @@
   &[aria-selected="true"] { color: var(--color-ink-default); }
   &[aria-selected="true"]::after { content: "→"; }
 }
+
+/* Panels fade in when they open (tabs and accordion). */
+.tab-list__item:not([hidden]) .tab-list__content:not([hidden]) { animation: wove-fade var(--motion-gentle) var(--motion-easing); }

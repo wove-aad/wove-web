@@ -13,6 +13,7 @@
   cursor: pointer;
   list-style: none;
   &::-webkit-details-marker { display: none; }
+  transition: background-color var(--motion-quick) var(--motion-easing), color var(--motion-quick) var(--motion-easing);
   &:hover { background: var(--color-surface-warm); }
   &.is-selected, [open] > & { background: var(--color-surface-inverse); color: var(--color-accent-on-action); }
 }

@@ -9,7 +9,7 @@
   font: var(--text-ui-bold);
   text-decoration: none;
   cursor: pointer;
-  transition: background-color var(--motion-fade) var(--motion-easing), color var(--motion-fade) var(--motion-easing);
+  transition: background-color var(--motion-quick) var(--motion-easing), color var(--motion-quick) var(--motion-easing);
 
   &[disabled] { opacity: 0.4; pointer-events: none; }
 }

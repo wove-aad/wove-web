@@ -8,7 +8,7 @@
       <span aria-hidden="true">→</span>
     </span>
 <?php if (!empty($body)): ?>
-    <span class="service-photo-card__body"><?= html($body) ?></span>
+    <span class="service-photo-card__body"><span><?= html($body) ?></span></span>
 <?php endif ?>
   </span>
 </a>

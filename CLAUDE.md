@@ -29,6 +29,16 @@ Kirby 5 site for wove.group. Rebuild started January 2027. Keep this file short:
 - **No new dependencies** (Composer, npm or Kirby plugins) without asking first.
 - **Config:** `debug` is off except locally. No public maintenance routes.
 
+## Security rules
+
+- **Never trust input.** Validate every form field, URL parameter and upload against what you expect. Escape all output with `html()`, `esc()` or `->html()`; never echo raw field values.
+- **Forms:** CSRF token (`csrf()`), a honeypot field, server-side validation and a rate limit on every form.
+- **Uploads:** restrict file blueprints by type and size (`accept`). Never run or include an uploaded file.
+- **Panel:** don't widen role permissions without asking. Accounts and passwords never go in git.
+- **Headers:** keep HSTS, the Content Security Policy and the other security headers in `.htaccess` working. A new script, font or embed needs the policy updated on purpose.
+- **Dependencies:** keep Kirby and plugins current. Flag any security release you notice.
+- **Errors:** show visitors a plain message. Never show paths, stack traces or versions.
+
 ## Design rules that code must keep
 
 - **Type:** Instrument Serif for the human one-liner (display, page title, heading, statement). Ballinger Medium for naming things (labels, card titles). Ballinger Regular for explaining (body, intro, UI).

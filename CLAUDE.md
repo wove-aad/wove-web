@@ -35,7 +35,7 @@ Kirby 5 site for wove.group. Rebuild started January 2027. Keep this file short:
 - **Forms:** CSRF token (`csrf()`), a honeypot field, server-side validation and a rate limit on every form.
 - **Uploads:** restrict file blueprints by type and size (`accept`). Never run or include an uploaded file.
 - **Panel:** don't widen role permissions without asking. Accounts and passwords never go in git.
-- **Headers:** keep HSTS, the Content Security Policy and the other security headers in `.htaccess` working. A new script, font or embed needs the policy updated on purpose.
+- **Headers:** security headers live in `.htaccess`. Only `X-Content-Type-Options` is set so far; HSTS, a Content Security Policy, `Referrer-Policy` and `frame-ancestors` are added before launch. After that, a new script, font or embed needs the policy updated on purpose.
 - **Dependencies:** keep Kirby and plugins current. Flag any security release you notice.
 - **Errors:** show visitors a plain message. Never show paths, stack traces or versions.
 

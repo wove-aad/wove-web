@@ -1,11 +1,9 @@
 .post-header {
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
   gap: var(--space-l);
-  min-block-size: var(--layout-hero-min-height);
-  padding-block: var(--space-xl) var(--space-2xl);
+  padding-block: var(--space-section) var(--space-2xl);
   text-align: center;
 }
 .post-header__meta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-s); font: var(--text-small); color: var(--color-ink-muted); }

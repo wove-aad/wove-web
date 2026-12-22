@@ -1,16 +1,6 @@
 <?php
-// ====================================================================
-// STAGING CONFIG
-// ====================================================================
+// Staging. Debug stays off: staging is public, and error pages would show code.
+// Turn it on locally in config.localhost.php instead.
 return [
-    'debug'  => true,
-    'panel.install' => true,
-    // 'cache' => [
-    //     'pages' => [
-    //         'active' => true,
-    //         'ignore' => function ($page) {
-    //             return $page->ignoreCache()->isTrue();
-    //         }
-    //     ]
-    // ]
+    'debug' => false,
 ];

@@ -10,7 +10,7 @@ $projects = $projects->isNotEmpty() ? $projects : wove_projects()->limit(5);
 $lead     = $projects->first();
 $area     = $page->featuredArea()->toPage();
 $areaWork = $page->featuredProject()->toPage();
-$areaPosts = $area ? wove_posts()->filter(fn ($p) => wove_area($p)?->is($area))->limit(3) : null;
+$areaProjects = $area ? wove_projects()->filter(fn ($p) => wove_area($p)?->is($area) && !$p->is($areaWork))->limit(3) : null;
 $posts    = $page->posts()->toPages();
 $posts    = $posts->isNotEmpty() ? $posts : wove_posts()->limit(3);
 snippet('header');
@@ -103,10 +103,10 @@ snippet('header');
       </div>
       <div class="home-areas__image"><?php snippet('components/media', ['image' => wove_cover($areaWork), 'ratio' => 4 / 3, 'sizes' => '(min-width: 1024px) 40vw, 100vw']) ?></div>
     </div>
-<?php if ($areaPosts && $areaPosts->isNotEmpty()): ?>
-    <ul class="home-areas__posts">
-<?php foreach ($areaPosts as $post): ?>
-      <li><a href="<?= $post->url() ?>"><span class="home-areas__post-title"><?= $post->title()->html() ?></span><span class="home-areas__post-meta"><?= html(implode(', ', array_map('ucfirst', wove_services($post)))) ?> · <?= wove_reading_time($post) ?></span></a></li>
+<?php if ($areaProjects && $areaProjects->isNotEmpty()): ?>
+    <ul class="home-areas__posts" aria-label="More projects in <?= $area->title()->html() ?>">
+<?php foreach ($areaProjects as $project): ?>
+      <li><a href="<?= $project->url() ?>"><span class="home-areas__post-title"><?= $project->title()->html() ?></span><span class="home-areas__post-meta"><?= html(implode(' · ', array_filter([$project->client()->toPage()?->title()->value(), implode(', ', array_map('ucfirst', wove_services($project)))]))) ?></span></a></li>
 <?php endforeach ?>
     </ul>
 <?php endif ?>

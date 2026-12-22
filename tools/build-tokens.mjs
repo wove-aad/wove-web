@@ -63,7 +63,7 @@ const bps = [
   ['smallDesktop', 1024],
   ['largeDesktop', 1440],
 ];
-const layoutKeys = { spaceGutter: 'space-gutter', spaceGap: 'space-gap', spaceSection: 'space-section', spaceHeading: 'space-heading', columns: 'grid-columns', postCardHeight: 'size-post-card' };
+const layoutKeys = { spaceGutter: 'space-gutter', spaceGap: 'space-gap', spaceSection: 'space-section', spaceHeading: 'space-heading', columns: 'grid-columns', postCardHeight: 'size-post-card', cardsVisible: 'layout-cards-visible' };
 
 function breakpointVars(name) {
   const bp = t.breakpoint[name];

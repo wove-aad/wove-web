@@ -27,7 +27,9 @@
 .home-now__list {
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: min(85%, 26rem);
+  /* Three or more: about layout-cards-visible cards on screen, the next one peeking in.
+     Widths stop growing at the page width, so very large screens fit more. */
+  grid-auto-columns: calc((min(100%, var(--width-page) - 2 * var(--space-gutter)) - 2 * var(--space-gap)) / var(--layout-cards-visible));
   gap: var(--space-gap);
   margin: 0;
   padding: 0 var(--space-gutter) var(--space-s);
@@ -38,6 +40,20 @@
   scrollbar-width: none;
   & > li { scroll-snap-align: start; }
   & .right-now-card { block-size: 100%; }
+}
+/* One or two: they share the full width, no scrolling. */
+.home-now__list:not(:has(> li:nth-child(3))) {
+  grid-auto-flow: row;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  overflow: visible;
+}
+/* One: a single line, service then title. */
+.home-now__list:has(> li:only-child) .right-now-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-l);
+  min-block-size: 0;
 }
 
 .home-services {

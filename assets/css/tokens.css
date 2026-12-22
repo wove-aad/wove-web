@@ -68,7 +68,6 @@
   --width-article: 720px;
   --width-measure: 560px;
   --layout-hero-min-height: 80svh;
-  --layout-cards-visible: 2.5;
   --motion-quick: 200ms;
   --motion-gentle: 400ms;
   --motion-slow: 1000ms;
@@ -112,6 +111,7 @@
   --space-heading: 32px;
   --grid-columns: 4;
   --size-post-card: 440px;
+  --layout-cards-visible: 1.15;
   --size-display: 64px;
   --size-cta: 56px;
   --size-feature: 56px;
@@ -137,6 +137,7 @@
     --space-heading: 40px;
     --grid-columns: 8;
     --size-post-card: 560px;
+    --layout-cards-visible: 1.6;
     --size-display: 96px;
     --size-cta: 72px;
     --size-feature: 64px;
@@ -163,6 +164,7 @@
     --space-heading: 48px;
     --grid-columns: 12;
     --size-post-card: 560px;
+    --layout-cards-visible: 2.5;
     --size-display: 128px;
     --size-cta: 88px;
     --size-feature: 80px;
@@ -189,6 +191,7 @@
     --space-heading: 56px;
     --grid-columns: 12;
     --size-post-card: 560px;
+    --layout-cards-visible: 2.5;
     --size-display: 168px;
     --size-cta: 112px;
     --size-feature: 104px;
